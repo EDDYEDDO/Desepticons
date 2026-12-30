@@ -9,7 +9,7 @@ docker build --platform linux/amd64 -t go1-participant:latest .
 docker run --rm --network none --entrypoint /entrypoint.sh go1-participant:latest ping
 ```
 
-## Запуск T2
+
 
 В репозитории симулятора, после загрузки образа Simulator, укажите его тег:
 
